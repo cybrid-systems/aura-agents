@@ -23,7 +23,7 @@ REDIS_BIN="${AURA_REDIS_BIN:-$HOME/code/aura-redis/native/build/aura_redis_serve
 DURATION="${AURA_PERF_SECONDS:-12}"
 REDIS_FREQ="${AURA_PERF_REDIS_FREQ:-499}"
 OUT="${AURA_PERF_OUT:-out/perf}"
-SUDO_PASS_FILE="${AURA_SUDO_PASS_FILE:-$HOME/keys/sudo}"
+SUDO_PASS_FILE="${AURA_SUDO_PASS_FILE:-$HOME/code/keys/sudo}"
 
 mkdir -p "$OUT"
 if ! command -v perf >/dev/null 2>&1; then

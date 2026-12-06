@@ -108,7 +108,7 @@ modified; the script owns all load.
 - `perf report --stdio --no-children` gives top symbols;
 - `perf script` is collapsed by `scripts/perf_flamegraph.py` into folded
   stacks and a static SVG (no Perl flamegraph dependency);
-- with root tracefs (`AURA_SUDO_PASS_FILE`, default `$HOME/keys/sudo`),
+- with root tracefs (`AURA_SUDO_PASS_FILE`, default `$HOME/code/keys/sudo`),
   `perf record -e sched:sched_switch -g -a` -> `perf_offcpu.py` produces
   the time-weighted off-CPU stacks and SVG;
 - `scripts/proc_schedstat.py` samples per-task runqueue wait and
@@ -148,7 +148,7 @@ Point both scripts at local checkouts:
 AURA_BIN=/path/to/aura \
 AURA_REDIS_BIN=/path/to/aura_redis_server \
 AURA_RUNNER_DIR=/path/to/aura-runner \
-AURA_SUDO_PASS_FILE=$HOME/keys/sudo \
+AURA_SUDO_PASS_FILE=$HOME/code/keys/sudo \
 bash scripts/live-acceptance.sh
 bash scripts/perf-live.sh
 ```
