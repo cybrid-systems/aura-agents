@@ -18,8 +18,8 @@ if [[ -z "$AURA_BIN" ]]; then
   fi
 fi
 AURA_BIN="$(cd "$(dirname "$AURA_BIN")" && pwd)/$(basename "$AURA_BIN")"
-RUNNER_DIR="${AURA_RUNNER_DIR:-$HOME/aura-runner}"
-REDIS_BIN="${AURA_REDIS_BIN:-$HOME/aura-redis/native/build/aura_redis_server}"
+RUNNER_DIR="${AURA_RUNNER_DIR:-$HOME/code/aura-runner}"
+REDIS_BIN="${AURA_REDIS_BIN:-$HOME/code/aura-redis/native/build/aura_redis_server}"
 DURATION="${AURA_PERF_SECONDS:-12}"
 REDIS_FREQ="${AURA_PERF_REDIS_FREQ:-499}"
 OUT="${AURA_PERF_OUT:-out/perf}"
